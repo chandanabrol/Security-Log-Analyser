@@ -17,12 +17,15 @@ A simple cybersecurity project that analyzes log files to detect suspicious acti
 ## How to Run
 
 1. Clone the repository
-git clone https://github.com/chandanabrol/Network-File-Utility
-2. Run the script:
+git clone https://github.com/chandanabrol/Security-Log-Analyzer
 
+2. Navigate to the folder:
+cd Security-Log-Analyzer
+
+3. Run the script:
 python log-analyzer.py
 
-3. Enter path to log file when prompted
+4. Enter path to log file when prompted
 
 ## Example Output
 - Total failed logins

@@ -5,7 +5,7 @@ import re
 failed_login = 0
 ip_count = {}
 
-file_path = r"D:\Security-Log-Analyser\security.log"
+file_path = r"D:\Security-Log-Analyzer\security.log"
 
 try:
     with open(file_path, "r") as f:
