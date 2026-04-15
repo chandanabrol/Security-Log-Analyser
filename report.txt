@@ -1,0 +1,9 @@
+Total failed logins: 4
+
+IP activity:
+192.168.1.10 -> 2
+10.0.0.5 -> 1
+8.8.8.8 -> 2
+172.16.0.2 -> 1
+
+Suspicious IPs:
